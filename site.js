@@ -179,6 +179,10 @@ if (stage) {
 		tools.hidden = !index;
 		const title = current.querySelector("strong")?.textContent || "Portrait";
 		stage.setAttribute("aria-label", `${title}. Explore next project`);
+		stage.setAttribute(
+			"aria-description",
+			current.querySelector("img")?.alt || "",
+		);
 		if (previous === current || reduced.matches) return;
 		outgoing = previous.cloneNode(true);
 		outgoing.hidden = false;
