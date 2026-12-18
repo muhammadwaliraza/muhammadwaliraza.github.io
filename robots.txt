@@ -3,4 +3,4 @@ User-agent: Bingbot
 User-agent: OAI-SearchBot
 User-agent: *
 Allow: /
-Sitemap: https://muhammadwali0.github.io/sitemap.xml
+Sitemap: https://muhammadwaliraza.github.io/sitemap.xml
